@@ -63,8 +63,15 @@ def main():
 
     entries = diary.entries(args.year, args.month)
     month_name = diary.MONTHS[args.month - 1].title()
-    # Use the year exactly as the edges record it, Old Style included.
-    year_label = edges[0]["year"].strip() or args.year
+
+    def year_label(day):
+        """Old Style: 1 Jan - 24 Mar carries the split year, 25 Mar onwards the
+        plain one. Taking it from the first edge mislabels a month that spans
+        the boundary, which March does."""
+        cal = int(args.year)
+        if args.month < 3 or (args.month == 3 and day <= 24):
+            return "%d/%02d" % (cal - 1, cal % 100)
+        return str(cal)
 
     # A node counts as "new" on the first day an edge touches it this month,
     # provided no earlier chunk used it.
@@ -77,10 +84,14 @@ def main():
                     first_seen.setdefault(ref, d)
 
     L = []
-    L.append("# Review worksheet - %s %s" % (month_name, year_label))
+    span = sorted(d for (_, d) in entries if not days or d in days)
+    heading_year = year_label(span[0]) if span else args.year
+    if span and year_label(span[-1]) != heading_year:
+        heading_year = "%s-%s" % (heading_year, year_label(span[-1]))
+    L.append("# Review worksheet - %s %s" % (month_name, heading_year))
     L.append("")
     L.append("%d edges over %d days. Mark each day `OK`, `FIX: ...`, or "
-             "`FLAG: ...` (a FLAG becomes a rule in DECISIONS.md)." %
+             "`FLAG: ...` (a FLAG becomes a rule in HUMANDECISIONS.md)." %
              (len(edges), len(by_day)))
     L.append("")
 
@@ -89,7 +100,7 @@ def main():
             continue
         L.append("---")
         L.append("")
-        L.append("## %d %s %s" % (day, month_name, year_label))
+        L.append("## %d %s %s" % (day, month_name, year_label(day)))
         L.append("")
         L.append("**Verdict:** _______")
         L.append("")
@@ -104,13 +115,13 @@ def main():
             L.append("")
             continue
 
-        L.append("| # | from | to | mode | companions | notes |")
+        L.append("| # | from | to | mode | named companions | evidence |")
         L.append("|---|------|----|------|------------|-------|")
         for e in seq:
             L.append("| %s | %s | %s | %s | %s | %s |"
                      % (e["id"], e["source"], e["target"], e["mode"],
-                        e["companions"].replace("|", "/"),
-                        e["notes"].replace("|", "/")))
+                        e["named_companions"].replace("|", "/"),
+                        e["evidence"].replace("|", "/")))
         L.append("")
 
         fresh = [nid for nid, d in first_seen.items() if d == day]
@@ -120,7 +131,11 @@ def main():
             for nid in sorted(fresh):
                 n = nodes.get(nid)
                 if n:
-                    bits = [b for b in (n["name"], n["location"], n["notes"]) if b]
+                    # evidence is the diary passage warranting the
+                    # identification, so the reviewer can check it in place.
+                    bits = [b for b in (n["name"], n["location"],
+                                        n.get("variants", ""),
+                                        n["notes"], n.get("evidence", "")) if b]
                     L.append("- `%s` - %s" % (nid, " / ".join(bits)))
                 else:
                     L.append("- `%s` - **MISSING from nodes.csv**" % nid)

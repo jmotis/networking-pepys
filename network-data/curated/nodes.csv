@@ -1,121 +1,277 @@
-id,name,location,latitude,longitude,notes
-home_axe_yard,Home Axe Yard,"Axe Yard, Westminster",51.502912,-0.127259,South of Downing St
-exeter_house_chapel,Exeter House Chapel,Covent Garden,51.511377,-0.120124,Peter Gunning
-john_pepys_house,Father House,Salisbury Court,51.5135,-0.1063,"John Pepys, Tailor, lived south of Fleet Street, St Brides Parish until 1661"
-turner_house,Turner House,Salisbury Court,51.5135,-0.1063,"John, Jane and Theophila Turner. Madame Morris?"
-sandwich_lodgings,Earl of Sandwich Lodgings,Whitehall Palace,,,"Managed by Edward Shipley (1659-62), Jemimah Montagu (Carteret after 1665)"
-lestrange_calthorpe_chamber,Lestrange Calthorpe Chamber,"Chancery Lane, Temple District",51.512622,-0.11026,"Walled district between Fleet St and the Thames, Sir Lestrange Calthorpe"
-john_crews_house,Mr Crews House,Lincoln's Inn Fields?,,,John Crew
-office_exchequer,Office Exchequer,Westminster Palace,51.500305,-0.124485,"Palace of Westminster, east side of New Palace Yard"
-westminster_hall,Westminster Hall,Westminster Palace,51.500047,-0.125216,Palace of Westminster
-the_new_market,The New Market,,,,
-fleet_street,Fleet Street,,,,
-wills_alehouse,Wills Ale House,Westminster Palace,,,Old Palace Yard
-whitehall_palace,Whitehall Palace,Whitehall Palace,51.504444,-0.125556,
-swan_inn,Swan Inn,Westminster Palace,,,New Palace Yard
-george_vines_house,George Vines House,,,,"George Vines, Deputy Chamberlain of the Receipt of the Exchequer"
-john_hunt_house,John Hunt House,"Axe Yard, Westminster",,,John and Elizabeth Hunt
-valentine_fage_house,Valentine Fage House,,,,"Mr. Valentine Fage, apothecary"
-harpers_tavern,Harpers Tavern,King Street,51.503582,-0.125849,"Tavern run by Harper family, Mrs. Mary Harper, located outside of King Street gate of Whitehall Palace opposite of Axe Yard"
-thomas_pepys_house,Thomas Pepys House,,,,"Cousin, in 1661 was living in St-Martin-in-the-Fields"
-stradwick_house,Stradwick House,,,,"Thomas and Elizabeth Stradwick, Elizabeth daughter of Richard Pepys"
-dr_hoares_house,Dr Hoares House,,,,Dr. William Hoare
-robert_mossum_church,Robert Mossum Church,,,,"Robert Mossum, Conducted sermons at Cary House in the Strand and St Peter, Pauls Wharf in the 1660s"
-turks_head_coffee_house,Turk's Head Coffee House,"New Palace Yard, Westminster",,,Home of the Rota Club
-alehouse_unknown_1,Alehouse Unknown,London,,,Mentioned in 10 Jan 1659/60
-cookshop_unknown_1,Cookshop Unknown,London,,,"Unknown location and name, 10 jan 1659/60"
-city_of_london,City of London,,,,Referencing the Royal Exchange?
-star_tavern,Star Tavern,Cheapside,,,"South side of Cheapside, near Royal Exchange, Francis Ringstead"
-mother_lams_pub,Mother Lams Pub,,,,
-the_half_moon_alehouse,The Half Moon Alehouse,,51.509693,-0.123912,
-thomas_wade_house,Thomas Wade House,"Axe Yard, Westminster",,,Thomas Wade
-george_downings_lodgings,George Downings Lodgings,,,,
-coffee_house_unknown_1,Coffeehouse Unknown,London,,,
-alehouse_unknown_2,Alehouse Unknown,London,,,
-tower_menagerie,Tower of London Menagerie,Tower of London,,,
-william_joyce_house,William Joyce House,,,,
-mr_stevens_house,Mr Stevens House,,,,
-kate_petit_house,Kate Petit House,,,,
-market_unknown_1,Market Unknown,London,,,
-alehouse_unknown_3,Alehouse Unknown,London,,,
-salisbury_court,Salisbury Court,Blackfriars,51.513824,-0.106214,Between Fleet Street and Dorset Stairs on the Thames
-parish_clerks_hall,Parish Clerks Hall,,,,
-green_dragon_pub,Green Dragon Pub,Lambeth Hill,,,"Lambeth Hill, Upper Thames Street"
-golden_lion_pub,Golden Lion Pub,Charing Cross,,,
-twickenham,Twickenham,Twickenham,,,
-william_fuller_lodging,William Fuller Lodging,,,,
-brentford,Brentford,Brentford,,,
-wilkinsons_cookshop,Wilkinson's Cookshop,"King Street, Westminster",,,"Between Sea Alley and Axe Yard, kept by William Wilkinson"
-harp_and_ball_tavern,Harp And Ball Tavern,Charing Cross,,,
-french_ordinary,French Ordinary,,,,
-james_marsh_lodgings,James Marsh Lodgings,Whitehall Palace,,,
-the_swan_pub,The Swan Pub,Old Fish Street,,,South of St Paul's Cathedral
-coffee_house_unknown_2,Coffee House Unknown 2,London,,,
-mr_sheply_lodgings,Mr Sheply Lodgings,,,,
-mr_vernon_lodging,Mr Vernon Lodging,London,,,Possibly John Vernon Quarter-master general
-mitre_tavern,Mitre Tavern,Fleet Street,51.513934,-0.109665,Hugh Steadman
-clerks_room_whitehall,Clerks Room Whitehall,Whitehall Palace,,,
-st_brides_church,St Brides Church,Fleet Street,51.513724,-0.105616,John Herring vicar of St Brides
-axe_brewhouse,Axe Brewhouse,"Axe Yard, Westminster",51.502876,-0.127794,"Axe Yard off King Street, now Fludyer Street"
-stone_gallery_whitehall,Stone Gallery Whitehall,Whitehall Palace,51.503868,-0.124712,"Ground floor of Whitehall, parallel to the Thames, below the Matted Gallery"
-cockpit_whitehall,Cockpit-in-Court Whitehall,Whitehall Palace,51.503907,-0.127297,
-james_pearse_house,James Pearse House,,,,
-thomas_pepys_shop,Thomas Pepys Shop,St. Paul's Churchyard,51.514344,-0.097778,
-william_wight_house,William Wight House,,,,Samuel Pepys' uncle
-st_pauls_churchyard,St Pauls Churchyard,St. Paul's Churchyard,51.514344,-0.097778,
-william_jessop_lodging,William Jessop Lodging,,,,
-crown_pub,Crown Pub,"New Palace Yard, Westminster",,,
-george_montagu_house,George Montagu House,,,,
-royal_exchange,Royal Exchange,,,,
-heaven_alehouse,Heaven Alehouse,"Old Palace Yard, Westminster",,,Adjacent to Westminster Hall
-st_clements_church,St Clement Danes Church,"Westminster, London",51.513107,-0.113898,
-wright_house,Wright House,,,,"Henry and Anne Wright, Anne sister of Jemima Montagu, wife of Sir Henry Wright"
-peter_gunning_church,Peter Gunning Church,,,,
-mr_torriano_house,Mr Torriano House,,,,
-richard_matthews_house,Richard Matthews House,,,,
-star_chamber_westminster,Star Chamber Westminster,Westminster Palace,51.5005,-0.1248,east side of new palace yard
-the_sun_tavern,The Sun Tavern,Chancery Lane,,,"""the Sun in Chancery Lane"", 20 Jan 1659/60"
-richard_sherwin_office,Richard Sherwin Office,,,,"Richard Sherwin; Pepys sent there by Mr Downing, 27 Jan 1659/60"
-downings_counsellor_chamber,Mr Downings Counsellor Chamber,,,,"Mr Downing's counsel, visited 1 Feb 1659/60; possibly Mr Stephens, the counsellor at the Temple (cf. 4 and 10 Feb) - unconfirmed"
-lincolns_inn,Lincoln's Inn,Holborn,,,"Inn of Court; ""Lincoln's Inn Court"" 4 Feb 1659/60"
-chequers_inn,The Chequers,Charing Cross,,,"An inn and ordinary. ""the Exchequer at Charing Cross"" 2 Feb, ""the Chequers"" 5 and 11 Feb 1659/60"
-edward_calthrop_grocer,Edward Clathrop Grocer,London Bridge,,,"Mr Calthrop, a grocer - distinct from Sir Lestrange Calthorpe of the Temple"
-bridge_tavern,Bridge Tavern,London Bridge,,,
-the_strand,The Strand,Westminster,,,"Landing place, ""over against Somerset House"", 2 Feb 1659/60"
-mrs_johnson_house,Mrs Johnson House,The Strand,,,"Mrs Johnson, the Earl of Sandwich's seamstress"
-st_james_park,St James's Park,Westminster,,,
-guard_chamber_whitehall,Guard Chamber Whitehall,Whitehall Palace,,,
-house_of_commons,House of Commons,Westminster Palace,,,"""the manner of the Houses sitting"" 3 Feb 1659/60"
-priors_rhenish_wine_house,Priors Rhenish Wine House,Westminster,,,"Cannon Row, Westminster, at the end of passage leading from King Street. ""Priors, the Rhenish wine-house"" 3 Feb; ""a Rhenish wine house"" 8 Feb 1659/60"
-palace_yard_westminster,Palace Yard Westminster,Westminster Palace,,,The entry does not say whether New or Old Palace Yard
-charing_cross,Charing Cross,Westminster,,,
-swan_house,Mr Swan House,,,,"Mr Swan, of the Exchequer"
-stephens_chamber_temple,Mr Stephens Chamber,The Temple,,,"""the Counsellor at the Temple, Mr. Stephens"" 4 Feb; ""Mr. Stevens our lawyer"" 10 Feb 1659/60"
-grays_inn,Gray's Inn,Holborn,,,Inn of Court
-alehouse_unknown_4,Alehouse Unknown,Holborn,,,"""we met with an acquaintance of his in the walks, and went and drank"" 4 Feb 1659/60 - drinking house near Gray's Inn, unnamed"
-thomas_widdrington_house,Lord Thomas Widdrington House,,,,Mr Swan's master
-scott_house,Scott House,,,,"Madam Scott and her husband, cf. 1 Feb 1659/60"
-bull_head_tavern,Bull Head Tavern,,,,
-the_temple,The Temple,Temple district,,,"Area-level node for ""the Temple"" where no chamber is named"
-st_pauls_school,St Paul's School,St. Paul's Churchyard,,,Pepys's own school; his brother John was a pupil
-john_stone_office,Captain John Stone Office,,,,"Captain Stone, concerned in Mr Downing's business"
-temple_gardens,Temple Gardens,The Temple,,,
-william_wheeler_house,Sir William Wheeler House,,,,Sir William Wheeler
-john_phelps_house,John Phelps House,,,,
-upper_bench_court,Upper Bench,Westminster Hall,,,"Court of Upper Bench, sitting in Westminster Hall"
-sugar_loaf_tavern,Sugar Loaf Tavern,Temple Bar,51.513455,-0.111742,"Fleet Street, ""a drinking-house near Temple Bar"" 9 Feb, named ""the Sugar Loaf by Temple Bar, where Swan and I were last night"" 10 Feb 1659/60"
-court_of_wards,Court of Wards,Westminster,,,
-exchequer_court,Court of Exchequer,Westminster Palace,,,"""the Exchequer, where the Barons were hearing of causes"" - the court, distinct from office_exchequer, Mr Downing's office"
-commons_lobby,House of Commons Lobby,Westminster Palace,,,
-cookshop_unknown_2,Cookshop Unknown,Temple Bar,,,"""within Temple Bar, we found a pullet ready roasted"" 11 Feb 1659/60"
-rolls_office_chancery,The Rolls Office,Chancery Lane,,,Rolls Office and Chapel
-james_chetwind_office,James Chetwind Office,Chancery Lane,,,
-guildhall,Guildhall,City of London,,,
-three_tuns_tavern,Three Tuns Tavern,Guildhall Yard,,,"""the 3 Tun tavern"", near Guildhall"
-alehouse_unknown_5,Alehouse Unknown,City of London,,,"Unnamed alehouse near Guildhall, 11 Feb 1659/60"
-merchant_house_unknown_1,Merchant House Unknown,City of London,,,"""a merchant's house hard by"" Guildhall, 11 Feb 1659/60; Sir Nicholas Crisp was there"
-moorfields,Moorfields,City of London,51.519038,-0.086882,"Near the Moorgate, divided into three areas Moorfields proper, Middle and Upper, near Bethlem Hospital Moorfields"
-john_playford_shop,John Playford Shop,,,,"John Playford, music seller"
-richard_cumberland_lodgings,Richard Cumberland Lodgings,,,,"Richard Cumberland, ""newly come out of the country from his living"" 5 Feb 1659/60"
-michael_hering_house,Michael Hering House,City of London,,,"Possibly located on Coleman Street, Hering the merchant, concerned in my Lord's Worcester money"
-new_exchange,The New Exchange,The Strand,,,Shopping arcade on the south side of the Strand; distinct from the Royal Exchange in the City
+id,name,variants,location,latitude,longitude,notes,evidence
+home_axe_yard,Home Axe Yard,,"Axe Yard, Westminster",51.502912,-0.127259,South of Downing St,
+exeter_house_chapel,Exeter House Chapel,,Covent Garden,51.511377,-0.120124,Peter Gunning preached here,"""to Mr. Gunning"" 29 Jan and 5 Feb 1659/60 refer to this chapel"
+john_pepys_house,Father House,,Salisbury Court,51.5135,-0.1063,"John Pepys, Tailor, lived south of Fleet Street, St Brides Parish until 1661",
+turner_house,Turner House,,Salisbury Court,51.5135,-0.1063,"John, Jane and Theophila Turner. Madame Morris?",
+sandwich_lodgings,Earl of Sandwich Lodgings,,Whitehall Palace,,,"Managed by Edward Shipley (1659-62), Jemimah Montagu (Carteret after 1665)",
+lestrange_calthorpe_chamber,Lestrange Calthorpe Chamber,,"Chancery Lane, Temple District",51.512622,-0.11026,"Walled district between Fleet St and the Thames, Sir Lestrange Calthorpe",
+john_crews_house,Mr Crews House,,Lincoln's Inn Fields?,,,John Crew,
+office_exchequer,Office Exchequer,,Westminster Palace,51.500305,-0.124485,"Palace of Westminster, east side of New Palace Yard",
+westminster_hall,Westminster Hall,,Westminster Palace,51.500047,-0.125216,Palace of Westminster,
+the_new_market,The New Market,,,,,,
+fleet_street,Fleet Street,,"Temple Bar, London",51.514216,-0.10878,,
+wills_alehouse,Wills Ale House,,Westminster Palace,,,Old Palace Yard,
+whitehall_palace,Whitehall Palace,,Whitehall Palace,51.504444,-0.125556,,
+swan_inn,Swan Inn,,Westminster Palace,,,New Palace Yard,
+swan_tavern_king_st,The Swan Tavern,,"King Street, Westminster",,,"Reached from the Leg in King Street, and ruled a separate place from swan_inn in New Palace Yard per DECISIONS section 6 flag 4","""After that to the Swan tavern, where we drank a quart or two of wine, and so parted"" 2 Mar 1659/60."
+george_vines_house,George Vines House,,,,,"George Vines, Deputy Chamberlain of the Receipt of the Exchequer",
+john_hunt_house,John Hunt House,,"Axe Yard, Westminster",,,John and Elizabeth Hunt,
+valentine_fage_house,Valentine Fage House,,,,,"Mr. Valentine Fage, apothecary",
+harpers_tavern,Harpers Tavern,,King Street,51.503582,-0.125849,"Tavern run by Harper family, Mrs. Mary Harper, located outside of King Street gate of Whitehall Palace opposite of Axe Yard",
+thomas_pepys_house,Thomas Pepys House,,,,,"Cousin, in 1661 was living in St-Martin-in-the-Fields",
+stradwick_house,Stradwick House,,,,,"Thomas and Elizabeth Stradwick, Elizabeth daughter of Richard Pepys",
+dr_hoares_house,Dr Hoares House,,,,,Dr. William Hoare,
+robert_mossum_church,Robert Mossum Church,,,,,"Robert Mossum, Conducted sermons at Cary House in the Strand and St Peter, Pauls Wharf in the 1660s",
+turks_head_coffee_house,Turk's Head Coffee House,,"New Palace Yard, Westminster",,,Home of the Rota Club,
+alehouse_unknown_1,Alehouse Unknown,,London,,,Mentioned in 10 Jan 1659/60,
+cookshop_unknown_1,Cookshop Unknown,,London,,,"Unknown location and name, 10 jan 1659/60",
+city_of_london,City of London,,,,,Referencing the Royal Exchange?,
+star_tavern,Star Tavern,,Cheapside,,,"South side of Cheapside, near Royal Exchange, Francis Ringstead",
+mother_lams_pub,Mother Lams Pub,,,,,,
+the_half_moon_alehouse,The Half Moon Alehouse,,,51.509693,-0.123912,,
+thomas_wade_house,Thomas Wade House,,"Axe Yard, Westminster",,,Thomas Wade,
+george_downings_lodgings,George Downings Lodgings,,,,,,
+coffee_house_unknown_1,Coffeehouse Unknown,,London,,,,
+alehouse_unknown_2,Alehouse Unknown,,London,,,,
+tower_menagerie,Tower of London Menagerie,,Tower of London,,,,
+william_joyce_house,William Joyce House,,,,,,
+mr_stevens_house,Mr Stevens House,,,,,,
+kate_petit_house,Kate Petit House,,,,,,
+market_unknown_1,Market Unknown,,London,,,,
+alehouse_unknown_3,Alehouse Unknown,,London,,,,
+salisbury_court,Salisbury Court,,Blackfriars,51.513824,-0.106214,Between Fleet Street and Dorset Stairs on the Thames,
+parish_clerks_hall,Parish Clerks Hall,,,51.510739,-0.093341,"Brode Lane, Upper Thames",
+green_dragon_pub,Green Dragon Pub,,Lambeth Hill,,,"Lambeth Hill, Upper Thames Street",
+golden_lion_pub,Golden Lion Pub,,Charing Cross,,,,
+twickenham,Twickenham,,Twickenham,51.44464,-0.335252,"Borough of Richmond, southwest London",
+william_fuller_lodging,William Fuller Lodging,,,,,,
+brentford,Brentford,,Middlesex,51.486131,-0.31012,,
+wilkinsons_cookshop,Wilkinson's Cookshop,,"King Street, Westminster",,,"Between Sea Alley and Axe Yard, kept by William Wilkinson",
+harp_and_ball_tavern,Harp And Ball Tavern,,Charing Cross,,,,
+french_ordinary,French Ordinary,,,,,,
+james_marsh_lodgings,James Marsh Lodgings,,Whitehall Palace,,,,
+the_swan_pub,The Swan Pub,,Old Fish Street,,,South of St Paul's Cathedral,
+coffee_house_unknown_2,Coffee House Unknown 2,,London,,,,
+mr_sheply_lodgings,Mr Sheply Lodgings,,,,,,
+mr_vernon_lodging,Mr Vernon Lodging,,London,,,Possibly John Vernon Quarter-master general,
+mitre_tavern,Mitre Tavern,,Fleet Street,51.513934,-0.109665,Hugh Steadman,
+clerks_room_whitehall,Clerks Room Whitehall,,Whitehall Palace,,,,
+st_brides_church,St Brides Church,,Fleet Street,51.513724,-0.105616,John Herring vicar of St Brides,
+axe_brewhouse,Axe Brewhouse,,"Axe Yard, Westminster",51.502876,-0.127794,"Axe Yard off King Street, now Fludyer Street",
+stone_gallery_whitehall,Stone Gallery Whitehall,,Whitehall Palace,51.503868,-0.124712,"Ground floor of Whitehall, parallel to the Thames, below the Matted Gallery",
+cockpit_whitehall,Cockpit-in-Court Whitehall,,Whitehall Palace,51.503907,-0.127297,,
+james_pearse_house,James Pearse House,,"Margaret churchyard, Westminster",,,,"""I found her in bed in her house in Margaret churchyard"" 28 Jun 1660"
+thomas_pepys_shop,Thomas Pepys Shop,,St. Paul's Churchyard,51.514344,-0.097778,,
+william_wight_house,William Wight House,,,,,Samuel Pepys' uncle,
+st_pauls_churchyard,St Pauls Churchyard,,St. Paul's Churchyard,51.514344,-0.097778,,
+william_jessop_lodging,William Jessop Lodging,,,,,,
+crown_pub,Crown Pub,,"New Palace Yard, Westminster",,,,
+george_montagu_house,George Montagu House,,,,,,
+royal_exchange,Royal Exchange,,"Cornhill Lane, City of London",51.513667,-0.087141,Near Leadenhall Market,
+heaven_alehouse,Heaven Alehouse,,"Old Palace Yard, Westminster",,,Adjacent to Westminster Hall,
+st_clements_church,St Clement Danes Church,,"Westminster, London",51.513107,-0.113898,,
+wright_house,Wright House,,,,,"Henry and Anne Wright, Anne sister of Jemima Montagu, wife of Sir Henry Wright",
+mr_torriano_house,Mr Torriano House,,,,,,
+richard_matthews_house,Richard Matthews House,,,,,,
+star_chamber_westminster,Star Chamber Westminster,,Westminster Palace,51.5005,-0.1248,east side of new palace yard,
+the_sun_tavern,The Sun Tavern,the Sun in Chancery Lane,Chancery Lane,,,,"""the Sun in Chancery Lane"", 20 Jan 1659/60"
+richard_sherwin_office,Richard Sherwin Office,,,,,"Richard Sherwin; Pepys sent there by Mr Downing, 27 Jan 1659/60",
+lincolns_inn,Lincoln's Inn,Lincoln's Inn Court,Holborn,,,Inn of Court,"""Lincoln's Inn Court"" 4 Feb 1659/60"
+chequers_inn,The Chequers,,Charing Cross,,,An inn and ordinary.,"""the Chequers"" 5 and 11 Feb 1659/60"
+edward_calthrop_grocer,Edward Calthrop Grocer,,London Bridge,,,"Mr Calthrop, a grocer - distinct from Sir Lestrange Calthorpe of the Temple",
+bridge_tavern,Bridge Tavern,,London Bridge,,,,
+the_strand,The Strand,,Westminster,,,,"Landing place, ""over against Somerset House"", 2 Feb 1659/60"
+mrs_johnson_house,Mrs Johnson House,,The Strand,,,"Mrs Johnson, the Earl of Sandwich's seamstress",
+st_james_park,St James's Park,,"Westminster, London",51.503159,-0.133719,"East of Buckingham Palace, west of Whitehall",
+guard_chamber_whitehall,Guard Chamber Whitehall,,Whitehall Palace,,,,
+priors_rhenish_wine_house,Priors Rhenish Wine House,Priors; the Rhenish wine-house,Westminster,,,"Cannon Row, Westminster, at the end of passage leading from King Street.","""Priors, the Rhenish wine-house"" 3 Feb; ""a Rhenish wine house"" 8 Feb 1659/60"
+palace_yard_westminster,Palace Yard Westminster,,Westminster Palace,,,The entry does not say whether New or Old Palace Yard,
+charing_cross,Charing Cross,,Westminster,,,,
+william_swan_house,William Swan House,,,,,"William Swan, of the Exchequer",
+stephens_chamber_temple,Mr Stephens Chamber,Mr Stevens,The Temple,,,,"""Mr. Downing's Counsellor"" 1 Feb; ""the Counsellor at the Temple, Mr. Stephens"" 4 Feb; ""Mr. Stevens our lawyer"" 10 Feb 1659/60 - one person, acting in the Downing/Squib case throughout"
+grays_inn,Gray's Inn,,Holborn,,,Inn of Court,
+alehouse_unknown_4,Alehouse Unknown,,Holborn,,,,"""we met with an acquaintance of his in the walks, and went and drank"" 4 Feb 1659/60 - drinking house near Gray's Inn, unnamed"
+thomas_widdrington_house,Lord Thomas Widdrington House,,,,,Mr Swan's master,
+scott_house,Scott House,,,,,"Madam Scott and her husband. Mrs Jem (Jemima Montagu) lodges here through February 1659/60, with Mrs Ann; 4 Feb places both at Scott's explicitly",
+bull_head_tavern,Bull Head Tavern,,,,,,
+the_temple,The Temple,,Temple district,,,,"Area-level node for ""the Temple"" where no chamber is named"
+st_pauls_school,St Paul's School,,St. Paul's Churchyard,,,Pepys's own school; his brother John was a pupil,
+john_stone_office,Captain John Stone Office,,,,,"Captain Stone, concerned in Mr Downing's business",
+temple_gardens,Temple Gardens,,The Temple,,,,
+william_wheeler_house,Sir William Wheeler House,,,,,Sir William Wheeler,
+john_phelps_house,John Phelps House,,,,,,
+upper_bench_court,Upper Bench,,Westminster Hall,,,"Court of Upper Bench, sitting in Westminster Hall",
+sugar_loaf_tavern,Sugar Loaf Tavern,,Temple Bar,51.513455,-0.111742,,"Fleet Street, ""a drinking-house near Temple Bar"" 9 Feb, named ""the Sugar Loaf by Temple Bar, where Swan and I were last night"" 10 Feb 1659/60"
+court_of_wards,Court of Wards,,Westminster,,,,
+exchequer_court,Court of Exchequer,,Westminster Palace,,,,"""the Exchequer, where the Barons were hearing of causes"" - the court, distinct from office_exchequer, Mr Downing's office"
+commons_lobby,House of Commons Lobby,,Westminster Palace,,,,
+cookshop_unknown_2,Cookshop Unknown,,Temple Bar,,,,"""within Temple Bar, we found a pullet ready roasted"" 11 Feb 1659/60"
+rolls_office_chancery,The Rolls Office,,Chancery Lane,,,Rolls Office and Chapel,
+james_chetwind_office,James Chetwind Office,,Chancery Lane,,,,
+guildhall,Guildhall,,City of London,51.515419,-0.091478,,
+three_tuns_tavern,Three Tuns Tavern,the 3 Tun tavern,Guildhall Yard,51.51555,-0.09253,By the gate of Guildhall Yard,"""the 3 Tun tavern"", near Guildhall"
+alehouse_unknown_5,Alehouse Unknown,,City of London,,,"Unnamed alehouse near Guildhall, 11 Feb 1659/60",
+merchant_house_unknown_1,Merchant House Unknown,,City of London,,,Sir Nicholas Crisp was there,"""a merchant's house hard by"" Guildhall, 11 Feb 1659/60"
+moorfields,Moorfields,,City of London,51.519038,-0.086882,"Near the Moorgate, divided into three areas Moorfields proper, Middle and Upper, near Bethlem Hospital Moorfields",
+john_playford_shop,John Playford Shop,,,,,"John Playford, music seller",
+richard_cumberland_lodgings,Richard Cumberland Lodgings,,,,,,"Richard Cumberland, ""newly come out of the country from his living"" 5 Feb 1659/60"
+michael_hering_house,Michael Hering House,,City of London,,,"Possibly located on Coleman Street, Hering the merchant, concerned in my Lord's Worcester money",
+new_exchange,The New Exchange,,The Strand,51.509393,-0.12316,Shopping arcade on the south side of the Strand; distinct from the Royal Exchange in the City,
+new_palace_yard_westminster,New Palace Yard,,Westminster Palace,51.500585,-0.125533,"northwest of the Houses of Parliament, Westminster","""then to the Hall, where in the Palace I saw Monk's soldiers abuse Billing and all the Quakers"" 7 Feb 1659/60"
+exchequer_tavern_charing_cross,The Exchequer Tavern,the King's Head Tavern,Charing Cross,,,kept distinct from chequers_inn,"""drank with him at the Exchequer at Charing Cross"" 2 Feb 1659/60. Renamed at the Restoration: ""drank with him at Charing Cross, now the King's Head Tavern"" 20 Jun 1660"
+jacobs_alehouse,Jacob's Alehouse,,Westminster,,,,"""drank a cup of ale at Jacob's"" 17 Feb 1659/60, after walking in the park"
+william_wotton_shop,William Wotton Shop,,,,,"William Wotton, shoemaker",
+alehouse_unknown_6,Alehouse Unknown,,Fleet Street,,,,"""I to Mr. Wotton's, and with him to an alehouse"" 18 Feb 1659/60, unnamed"
+marshes_whitehall,Marsh's,,Whitehall Palace,,,A drinking house at Whitehall,"""to Marsh's at Whitehall to drink"" 20 Feb, ""at Marsh's"" 22 Feb 1659/60"
+alehouse_unknown_7,Alehouse Unknown,,Westminster,,,,"""thence I took them to drink, and so put off my uncle"" 23 Feb 1659/60, unnamed"
+scotland_yard_stable,Mr Garthwayt Stable,,"Scotland Yard, Whitehall",,,the horse was lent to Pepys for the Cambridge journey,"""taking horse at Scotland Yard, at Mr. Garthwayt's stable"" 24 Feb 1659/60"
+anne_michell_shop,Anne Michell Shop,,Westminster Hall,,,"Mrs Anne Michell's shop, within Westminster Hall",
+ware_hertfordshire,Ware,,Hertfordshire,51.810437,-0.028177,,"""About Ware we overtook Mr. Blayton"" 24 Feb 1659/60"
+puckeridge_hertfordshire,Puckeridge,,Hertfordshire,51.891898,0.011746,,"""at Puckeridge we baited, where we had a loin of mutton fried"" 24 Feb 1659/60"
+chequer_inn_fowlmere,The Chequer Inn,,"Fowlmere, Cambridgeshire",52.092989,0.073098,"Chequers Inn, Fowlmere, Cambridgeshire; Distinct from chequers_inn and exchequer_tavern_charing_cross, both at Charing Cross","""as far as Foulmer, within six miles of Cambridge ... here we lay at the Chequer"" 24 Feb 1659/60."
+falcon_inn_cambridge,The Falcon Inn,,"Petty Cury, Cambridge",52.20498,0.120579,Pepys's lodging in Cambridge,"""my Inn"" throughout the entries of 25-27 Feb 1659/60, Pepys's lodging in Cambridge"
+christs_college_cambridge,Christ's College,,Cambridge,52.205415,0.1224,Mr Widdrington's chamber; Pepys's brother John was admitted here 25 Feb 1659/60,
+magdalene_college_cambridge,Magdalene College,,Cambridge,52.210453,0.116228,Pepys's own college; Mr Hill's chambers,
+john_angier_house_cambridge,John Angier House,,Cambridge,,,Cousin John Angier,
+mertons_shop_cambridge,Mr Merton Shop,,Cambridge,,,Bookseller; Pepys bought 'Elenchus Motuum' here 25 Feb 1659/60,
+three_tuns_tavern_cambridge,Three Tuns Tavern,,Cambridge,,,"Distinct from three_tuns_tavern in Guildhall Yard, City of London",
+kings_college_cambridge,King's College,,Cambridge,,,,"""the fields behind King's College, and in King's College Chapel Yard"" 26 Feb 1659/60"
+st_botolphs_church_cambridge,St Botolph's Church,,Cambridge,52.202494,0.118125,,
+rose_tavern_cambridge,Rose Tavern,,Cambridge,,,,
+white_hart_saffron_walden,The White Hart Inn,,"Saffron Walden, Essex",,,,"""at the White Hart, we set up our horses"" 27 Feb 1659/60"
+audley_end_house,Audley End House,,"Saffron Walden, Essex",,,,"""the stateliness of the ceilings, chimney-pieces, and form of the whole was exceedingly worth seeing"" 27 Feb 1659/60"
+almshouse_saffron_walden,Almshouse,,"Saffron Walden, Essex",,,,"""a very old hospital or almshouse, where forty poor people was maintained"" 27 Feb 1659/60"
+inn_epping,Inn at Epping,,"Epping, Essex",,,Unnamed inn; Pepys lodged here the night of 27 Feb 1659/60,
+st_pauls_cathedral,St Paul's Cathedral,,St. Paul's Churchyard,51.513829,-0.098218,"Ludgate Hill, City of London","""At Paul's I light ... I found Dr. Reynolds in the pulpit, and General Monk there"" 28 Feb 1659/60"
+plough_fleet_street,The Plough,,Fleet Street,,,"A hatter's; Pepys bought a hat here by my Lord's direction, 28 Feb 1659/60",
+greyhound_tavern,Greyhound Tavern,,Fleet Street,,,,
+sun_tavern_king_street,The Sun Tavern,,"King Street, Westminster",,,separate from the_sun_tavern in Chancery Lane,"""we went to the Sun Tavern in expectation of a dinner"" 16 Feb 1659/60"
+park_unknown_1,Park Unknown,,London,,,,"""we went and walked in the park till it was dark. I played on my pipe at the Echo"" 17 Feb 1659/60 - which park is not said"
+john_layton_apothecary,John Layton Apothecary,Mr Laxton's,City of London,,,My Lord's apothecary,"""Mr. Laxton's"" as the diary spells it, 1 Mar 1659/60"
+leg_tavern_king_st,The Leg,,"King Street, Westminster",,,,"""the Leg [another tavern] in King's street"" 2 Mar 1659/60"
+warwick_house,Warwick House,,Holborn,,,"Pepys waited in the great hall while my Lord dined, 3 Mar 1659/60","""Warwick House, in Holborn"""
+alehouse_unknown_8,Alehouse Unknown,,City of London,,,,"""met Mr. Gifford, who took me and gave me half a pint of wine"" 3 Mar 1659/60, unnamed"
+alehouse_unknown_9,Alehouse Unknown,,Drury Lane,,,,"""Tom Harper, who took me into a place in Drury Lane, where we drank a great deal of strong water"" 3 Mar 1659/60, unnamed"
+salutation_tavern,The Salutation Tavern,,Billingsgate,,,,"""by water to Billingsgate, at the Salutation Tavern"" 5 Mar 1659/60"
+george_pinkney_house,George Pinkney House,,Westminster,,,,"""he shewed me how he had alway kept the Lion and Unicorn, in the back of his chimney, bright, in expectation of the King's coming again"" 5 Mar 1659/60"
+whitehall_garden,Whitehall Garden,,Whitehall Palace,,,,"""he called me by myself to go along with him into the garden"" - where my Lord first asked Pepys to go to sea as his secretary, 6 Mar 1659/60"
+bell_tavern,The Bell,,"King Street, Westminster",,,,"""I went to the Bell"" for the carpenters' yearly Shrove Tuesday club, 6 Mar 1659/60"
+red_lion_tavern,The Red Lion,,"King Street, Westminster",,,,"""found him at the Lion with a pewterer"" 6 Mar 1659/60"
+st_jamess_palace,St James's Palace,,Westminster,51.504411,-0.137774,"Pall Mall, north of St. James's Park",
+angel_tavern,The Angel,,"King Street, Westminster",,,,"""the Angel in King Street, where Chetwind, Mr. Thomas and Doling were at oysters"" 7 Mar 1659/60, the first day of Lent"
+popes_head_alley,Pope's Head Alley,,City of London,,,"Adam Chard's, where Pepys bought a catcall, 7 Mar 1659/60",
+alehouse_unknown_10,Alehouse Unknown,,City of London,,,,"""Thence went and gave him a cup of ale"" 7 Mar 1659/60, unnamed"
+sun_tavern_threadneedle_st,The Sun Tavern,the Sun behind the Exchange,"Behind the Royal Exchange, City of London",,,"A third Sun, distinct from the_sun_tavern (Chancery Lane) and sun_tavern_king_street","""the Sun behind the Exchange"" 7 Mar 1659/60."
+cock_tavern,The Cock Tavern,,,,,,"""a health or two round at the Cock"" 7 Mar 1659/60"
+dog_tavern,The Dog Tavern,,Westminster,,,Next to the Mitre on King St and New Palace Yard.,"""This noon I met at the Dog tavern Captain Philip Holland"" 8 Mar 1659/60"
+paternoster_row,Paternoster Row,,City of London,51.514524,-0.099041,"Street running east/west, north of St. Paul's cathedral","""took my wife by land to Paternoster Row, to buy some Paragon for a petticoat"" 8 Mar 1659/60"
+admiralty,The Admiralty,,"Whitehall, Westminster",,,,
+painted_chamber_westminster,The Painted Chamber,,Westminster Palace,51.499,-0.1251,"St Edward's Chamber in the old Palace, named for its wall paintings",
+navy_office,The Navy Office,,"Seething Lane, City of London",,,Pepys moves into the adjoining house in July 1660,"""by coach, taking Mr. Butler with me to the Navy Office"" 9 Mar 1659/60."
+council_chamber_whitehall,Council Chamber Whitehall,,Whitehall Palace,,,,
+navy_treasurer_office,Navy Treasurer Office,,,,,"Mr Hutchinson, Treasurer for the Navy, cf. 8 Mar 1659/60",
+daniel_rawlinson_house,Daniel Rawlinson House,,City of London,,,,"""having left L200 of it with Mr. Rawlinson at his house for Sheply"" 10 Mar 1659/60"
+sun_tavern_fish_street_hill,The Sun Tavern,,"Fish Street Hill, City of London",,,A fourth Sun,"""the Sun tavern on Fish Street Hill"" 10 Mar, and 15 Mar 1659/60."
+robert_blackborne_house,Robert Blackborne House,,,,,"Robert Blackborne, Secretary to the Admiralty",
+bedells_bookshop,Bedell Bookshop,,"Temple Gate, Fleet St",,,,"""Bedells the bookseller's at the Temple gate"" 12 Mar 1659/60"
+white_horse_king_street,The White Horse,,"King Street, Westminster",,,,"""the White Horse in King Street, where I got Mr. Buddle's horse"" 12 Mar 1659/60"
+robert_bowyer_house,Mr Bowyer House,,"Huntsmoor, Buckinghamshire",,,Where Elizabeth Pepys was to board while Pepys was at sea; he lodged here the night of 12 Mar 1659/60,
+roberts_whitehall,Roberts,,Whitehall Palace,,,,"""at drink with them at Roberts at Whitehall"" 13 Mar 1659/60"
+john_creed_chamber,John Creed Chamber,,,,,"John Creed, deputy treasurer to the Fleet",
+fish_street_london,Fish Street,,City of London,,,,"""in Fish Street my wife and I bought a bit of salmon"" 15 Mar 1659/60"
+fox_tavern,The Fox,,"King Street, Westminster",,,,"""the Fox in King-street to supper on a brave turkey of Mr. Hawly's"" 15 Mar 1659/60"
+shotts_woodmonger_whitehall,Shott's,,"Whitehall, Westminster",,,A woodmonger.,"""To Whitehall to bespeak some firing for my father at Shott's"" 8 Mar 1659/60"
+chequer_inn_holborn,The Chequer,,Holborn,,,"A fourth Chequer, distinct from chequers_inn and exchequer_tavern_charing_cross (Charing Cross) and chequer_inn_fowlmere","""took my wife by coach to the Chequer in Holborn"" 17 Mar 1659/60, where Elizabeth Pepys took the coach for Huntsmoor."
+crisp_house_axe_yard,Mrs Crisp House,,"Axe Yard, Westminster",,,"Pepys lodged here the nights of 17-21 March 1659/60, his wife gone to Huntsmoor and his own house locked up","""his mother's house by me in Axe Yard""."
+richard_jervas_barber,Richard Jervas the Barber,,"Palace Yard, Westminster",,,Pepys began hiring his man to go to sea,"""the barber's (Jervas) in Palace Yard"" 18 Mar"
+alehouse_unknown_11,Alehouse Unknown,,Drury Lane,,,a separate occasion from alehouse_unknown_9,"""Mr. Woodfine, who took me to an alehouse in Drury Lane"" 18 Mar 1659/60, unnamed"
+thomas_blagrave_house,Thomas Blagrave House,,,,,,"""called at Mr. Blagrave's, where I took up my note that he had of mine for 40s."" 18 Mar 1659/60"
+tavern_unknown_1,Tavern Unknown,,,,,,"""a tavern over against Mr. Pierce's"" 21 Mar 1659/60, unnamed"
+popes_head_tavern_chancery_lane,The Pope's Head Tavern,,Chancery Lane,,,distinct from popes_head_alley in the City,"""the Pope's Head Tavern in Chancery Lane"" 22 Mar 1659/60"
+mounts_chamber,Mr Mount Chamber,,,,,,"""Doling and Luellin would have me go with them to Mount's chamber"" 22 Mar 1659/60"
+william_montagu_chamber,William Montagu Chamber,,,,,,"""carried my Lord's will in a black box to Mr. William Montagu for him to keep"" 23 Mar 1659/60"
+tower_of_london,Tower of London,,City of London,,,,"""to the Tower, where the barges staid for us"" 23 Mar 1659/60"
+the_swiftsure,The Swiftsure,,,,,"My Lord's ship until the Naseby was ready. Pepys boarded 23 Mar 1659/60 and lived aboard; she lay in Long Reach, fell into the Hope on 27 March and lay below Gravesend from the 29th. A named ship is one node however far she sails (README 13-14)",
+anthony_robins_whitehall,Anthony Robins,Tony Robins's; Roberts at Whitehall,Whitehall Palace,,,,"""then to Tony Robins's"" 19 Mar 1659/60; kept separate from roberts_whitehall, ""Roberts at Whitehall"" 13 Mar, per the review"
+the_naseby,The Naseby,the Nazeby; the Charles,,,,My Lord's flagship. Pepys moved from the Swiftsure into her on 2 Apr 1660 and lived aboard.,"Renamed the Charles on 23 May 1660 -- ""the King and Duke altered the name of some of the ships, viz. the Nazeby into Charles"" -- and kept as one node, per DECISIONS section 7 ruling 5"
+the_london,The London,,,,,The the_ prefix distinguishes the vessel from city_of_london,"A ship of the fleet, visited 24 Apr 1660: ""on board the London, which hath a state-room much bigger than the Nazeby, but not so rich""."
+the_speaker,The Speaker,the Mary,,,,visited 25 Apr 1660.,"A ship of the fleet, ""a very brave ship"", Captain Clerke's; Renamed the Mary on 23 May 1660 -- ""the Speakers Mary"" -- and kept as one node, per DECISIONS section 7 ruling 5"
+the_assistance,The Assistance,,,,,"A ship of the fleet, visited 30 Apr 1660; Captain Sparling's",
+deal_kent,Deal,,Kent,,,,"""we took boat and first went on shore, it being very pleasant in the fields; but a very pitiful town Deal is"" 30 Apr 1660"
+fullers_alehouse_deal,Fuller's,,"Deal, Kent",,,,"""Fuller's (the famous place for ale), but they have none but what was in the vat"" 30 Apr 1660"
+pooles_tavern_deal,Poole's,,"Deal, Kent",,,,"""Poole's, a tavern in the town, where we drank"" 30 Apr 1660"
+ship_unknown_1,Ship Unknown,,,,,"Sir Richard Stayner's ship, the Rear-Admiral's, visited 3 and 22 May 1660. The diary never names her. FLAG",
+the_plymouth,The Plymouth,the Plimouth,,,,"A ship of the fleet, visited 3 May 1660",
+the_essex,The Essex,,,,,"A ship of the fleet, visited 3 May 1660",
+scheveningen,Scheveningen,,South Holland,,,"Schevingen, the port of the Hague, and the fleet's landing place","""his Majesty had chosen the best place, Scheveling, for his embarking"" 4 May 1660"
+the_hague,The Hague,,South Holland,,,,"""The Hague is a most neat place in all respects"" 14 May 1660"
+lodging_unknown_1,Lodging Unknown,,The Hague,,,never named,"""our lodging"" at the Hague, where Pepys slept the nights of 14, 17, 18 and 19 May 1660"
+prince_of_orange_court_the_hague,Prince of Orange Court,,The Hague,,,"the Prince of Orange, afterwards William III","""About 10 at night the Prince comes home, and we found an easy admission"" 14 May 1660"
+eating_house_unknown_1,Eating House Unknown,,The Hague,,,,"""we went to a place we had taken to sup in, where a sallet and two or three bones of mutton were provided for a matter of ten of us"" 14 May 1660"
+grande_salle_the_hague,The Grande Salle,,The Hague,,,,"""the Grande Salle where we were shewed the place where the States General sit in council ... things to be sold, as in Westminster Hall"" 15 May 1660"
+bookshop_unknown_1,Bookshop Unknown,,The Hague,,,,"""to a bookseller's and bought for the love of the binding three books"" 15 May 1660"
+tavern_unknown_2,Tavern Unknown,,Scheveling,,,,"""we went into a house of entertainment and drank there, the wind being very high"" 15 May 1660"
+french_house_the_hague,French House,,The Hague,,,,"""we went and dined at a French house, but paid 16s. for our part of the club"" 17 May 1660"
+kings_court_the_hague,King's Court,,The Hague,,,,"Where Pepys kissed Charles II's hand, 17 May 1660: ""The King seems to be a very sober man; and a very splendid Court he hath"""
+edward_hyde_lodging_the_hague,Edward Hyde Lodging,,The Hague,,,,"""From the King to the Lord Chancellor, who did lie bed-rid of the gout"" 17 May 1660"
+queen_of_bohemia_court_the_hague,Queen of Bohemia Court,,The Hague,,,,"""I and the rest went to see the Queen, who used us very respectfully; her hand we all kissed"" 17 May 1660"
+thomas_fuller_lodging,Dr Thomas Fuller Lodging,,The Hague,,,taken to be that tavern. FLAG,"""I met with Dr. Fullers whom I sent to a tavern with Mr. Edw. Pickering ... After that to the Dr.'s, where we drank a while or so"" 17 May 1660"
+princess_dowagers_house,Princess Dowager House,,"Near the Hague, South Holland",,,visited 17 and 18 May 1660,"""a house of the Princess Dowager's in a park about half-a-mile or a mile from the Hague, where there is one, the most beautiful room for pictures in the whole world"""
+voorhout_the_hague,The Voorhout,,The Hague,,,,"""took a tour or two about the Forehault, where the ladies in the evening do as our ladies do in Hide Park"" 17 May 1660"
+delft,Delft,,South Holland,,,,"""It is a most sweet town, with bridges, and a river in every street"" 18 May 1660"
+old_church_delft,Old Church,,"Delft, South Holland",,,,"""the church where Van Trump lies entombed with a very fine monument"" 18 May 1660"
+great_church_delft,Great Church,,"Delft, South Holland",,,,"""the great church, that stands in a fine great market-place, over against the Stadt-house ... a stately tomb of the old Prince of Orange"" 18 May 1660"
+guesthouse_delft,The Guesthouse,,"Delft, South Holland",,,,"""the Guesthouse, where it was very pleasant to see what neat preparation there is for the poor"" 18 May 1660"
+english_house_delft,English House,,"Delft, South Holland",,,,"""we light by chance of an English house to drink in, where we were very merry"" 18 May 1660"
+commissioner_petts_lodging_the_hague,Commissioner Pett Lodging,,The Hague,,,,"""went with the Parson to supper to Commissioner Pett, where we sat late"" 18 May 1660"
+picture_shop_unknown_1,Picture Shop Unknown,,The Hague,,,,"""At the Hague we went to buy some pictures, where I saw a sort of painting done upon woollen cloth"" 19 May 1660"
+barber_unknown_1,Barber Unknown,,The Hague,,,the linen shop is given no place,"""out to buy some linen to wear against to-morrow, and so to the barber's"" 19 May 1660"
+loosduinen,Loosduinen,,South Holland,,,,"Loosduinen, ""where the 365 children were born ... The thing was done about 200 years ago"" 19 May 1660"
+drinking_house_unknown_1,Drinking House Unknown,,"Lausdune, South Holland",,,,"""a little drinking house where there were a great many Dutch boors eating of fish in a boorish manner"" 19 May 1660"
+dutch_house_unknown_1,Dutch House Unknown,,The Hague,,,,"""who took me to a Dutch house, where there was an exceeding pretty lass"" 19 May 1660"
+church_scheveningen,Church at Scheveningen,,"Scheveningen, South Holland",,,,"""the church at Scheveling, which was pretty handsome, and in the chancel a very great upper part of the mouth of a whale"" 20 May 1660"
+dover,Dover,,Kent,,,,"Where Charles II landed, 25 May 1660: ""received by General Monk with all imaginable love and respect at his entrance upon the land of Dover"""
+cliff_unknown_deal,Cliff Unknown,,"Between Deal and the South Foreland, Kent",,,"Not named, and Dover is not mentioned. FLAG","""a very high cliff by the sea-side"", measured by my Lord with two sticks at ""not above thirty-five yards high""; from the top ""we saw and heard our guns in the fleet go off"" and ""could see above twenty miles into France"", 29 May 1660."
+dutch_ship_unknown,Dutch Ship Unknown,,,,,,"The Rear-Admiral's ship, 22 May 1660: ""the Dukes and my Lord to see the Vice and Rear-Admirals"". Never named, and kept apart from ship_unknown_1 (Stayner's, 3 May) by the GRA's May review"
+canterbury,Canterbury,,Kent,,,,"""Came to Canterbury, dined there"" 8 Jun 1660"
+canterbury_cathedral,Canterbury Cathedral,the minster,"Canterbury, Kent",,,,"""I saw the minster and the remains of Becket's tomb"" 8 Jun 1660"
+sittingbourne,Sittingbourne,Sittiligborne,Kent,,,,"""To Sittiligborne and Rochester"" 8 Jun 1660"
+rochester,Rochester,,Kent,,,,"""At Chatham and Rochester the ships and bridge"" 8 Jun 1660"
+chatham,Chatham,,Kent,,,,"""At Chatham and Rochester the ships and bridge"" 8 Jun 1660"
+gravesend,Gravesend,,Kent,,,,"""Come to Gravesend"" 8 Jun 1660"
+inn_unknown_1,Inn Unknown,,"Gravesend, Kent",,,,"Where Pepys slept the night of 8 Jun 1660; ""25s. the reckoning for very bare. Paid the house"" 9 Jun 1660. Never named"
+covent_garden,Covent Garden,,Westminster,,,,"""Back with him by coach and left him in Covent Garden"" 11 Jun 1660"
+watkins_lodging,Mr Watkins Lodging,,,,,,"""After that with Mr. Moore about Privy Seal business. To Mr. Watkins"" 11 Jun 1660"
+dorset_house,Dorset House,,"Salisbury Court, Fleet Street",,,,"""with him to Dorset House to the Chancellor"" 11 Jun 1660; the Lord Chancellor's residence"
+duke_of_gloucester_lodging,Duke of Gloucester Lodging,,,,,,"""So to my Lord and with him to the Duke of Gloucester"" 12 Jun 1660"
+speakers_house,The Speaker House,,,,,,"""The two Dukes dined with the Speaker, and I saw there a fine entertainment and dined with the pages"" 12 Jun 1660"
+faithorne_shop,Faithorne Shop,the Faithornes,,,,,"""whither came Mr. Greatorex, and with him to the Faithornes"" 12 Jun 1660; William Faithorne, engraver and printseller"
+devils_tavern,The Devil Tavern,,,,,,"""with him to the Faithornes, and so to the Devils tavern"" 12 Jun 1660"
+lady_pickering_house,Lady Pickering House,,,,,,"""To my Lady Pickering with the plate that she did give my Lord the other day"" 14 Jun 1660"
+tavern_unknown_3,Tavern Unknown,,,,,,"""After that to a tavern with Washington the Purser, very gallant, and ate and drank"" 14 Jun 1660. Unnamed. NOTE this number previously held the Hague tavern of 17 May, since renamed thomas_fuller_lodging. FLAG"
+alehouse_unknown_12,Alehouse Unknown,,"Brewer's Yard, Westminster",,,,"""then to a new alehouse in Brewer's Yard, where Winter that had the fray with Stoakes"" 14 Jun 1660"
+dolphin_tavern,The Dolphin Tavern,,,,,,"""with Mr. Turner to the Dolphin and drunk"" 15 Jun 1660"
+william_symons_house,William Symons House,,,,,,"""so by water to W. Symons, where D. Scobell with his wife, a pretty and rich woman"" 15 Jun 1660"
+fenner_house,Fenner House,,,,,,"""and then to see my uncle and aunt Fenner"" 15 Jun 1660"
+harveys_alehouse,Harveys Alehouse,,Near Salisbury Court,,,,"""Murford took me to Harvey's by my father's to drink and told me of a business that I hope to get L5 by"" 16 Jun 1660"
+parliament_house,The Parliament House,,Westminster Palace,,,,"""With him to the Parliament House, where he did intend to have gone to have made his appearance to-day"" 18 Jun 1660"
+mrs_brown_lodging,Mrs Brown Lodging,,Westminster,,,,"""He went to Mrs. Brown's, and staid till word was brought him what was done in the House"" 18 Jun 1660"
+trinity_house_stepney,Trinity House,,Stepney,,,,"""By barge to Stepny with my Lord, where at Trinity House we had great entertainment"" 18 Jun 1660"
+great_wardrobe,The Great Wardrobe,,"Puddle Wharf, City of London",,,,"""with my Lord to see the great Wardrobe, where Mr. Townsend brought us to the governor of some poor children in tawny clothes"" 21 Jun 1660"
+shield_gallery_whitehall,The Shield Gallery,,"Whitehall Palace, Westminster",,,,"""where the Duke of York not being up, we walked a good while in the Shield Gallery"" 22 Jun 1660"
+brigham_house,Brigham House,,,,,,"""had the great coach to Brigham's, who went with me to the Half Moon"" 22 Jun 1660; formerly the King's coach-maker"
+frezendorf_house,Lord Frezendorf House,,,,,,"""With my Lord, to my Lord Frezendorfe's, where he dined to-day"" 23 Jun 1660"
+hargrave_house_st_martins_lane,Hargrave House,,"St Martin's Lane, Westminster",,,,"""dined with him at Hargrave's, the Cornchandler, in St. Martin's Lane, where a good dinner"" 23 Jun 1660"
+backwell_goldsmith,Backwell the Goldsmith,,City of London,,,,"""changing all my Dutch money at Backwell's for English"" 23 Jun 1660; Edward Backwell, goldsmith-banker"
+cardinals_cap_tavern,The Cardinals Cap,,,,,,"""and then to Cardinal's Cap, where he and the City Remembrancer who paid for all"" 23 Jun 1660"
+three_tuns_tavern_charing_cross,The Three Tuns,the old Three Tuns,"Charing Cross, Westminster",,,,"""who went with me to the old Three Tuns, at Charing Cross"" 26 Jun 1660. Distinct from three_tuns_tavern in Guildhall Yard and three_tuns_tavern_cambridge"
+secretary_nicholas_lodging,Secretary Nicholas Lodging,,,,,,"""I went to Secretary Nicholas to carry him my Lord's resolutions about his title, which he had chosen, and that is Portsmouth"" 26 Jun 1660"
+whitefriars,Whitefriars,,City of London,,,,"""carried him and my wife to Whitefriars, and myself to Puddlewharf"" 26 Jun 1660"
+puddle_wharf,Puddle Wharf,Puddlewharf,City of London,,,,"""and myself to Puddlewharf, to the Wardrobe, to Mr. Townsend"" 26 Jun 1660"
+swan_tavern_dowgate,The Swan,,"Dowgate, City of London",,,,"""at the Swan, at Dowgate, a poor house and ill dressed, but very good fish and plenty"" 27 Jun 1660. Distinct from swan_inn, swan_tavern_king_st and the_swan_pub"
+coventry_lodging,Mr Coventry Lodging,,,,,,"""To Mr. Coventry, who told me that he would do me all right in my business"" 28 Jun 1660; William Coventry, secretary to the Duke of York"
+clothworkers_hall,Clothworkers Hall,,City of London,,,,"""carried my wife and Mrs. Pierce to Clothworkers'-Hall, to dinner ... a brave hall, good company, and very good music"" 28 Jun 1660"
+geffery_palmer_lodging,Sir Geffery Palmer Lodging,,,,,,"""Then to Sir Geffery Palmer, to give them to him to have bills drawn upon them"" 29 Jun 1660; Attorney-General"
+fanshawe_lodging,Sir Richard Fanshawe Lodging,,,,,,"""By times to Sir R. Fanshawe to draw up the preamble to my Lord's Patent"" 30 Jun 1660"
+edward_walker_lodging_st_giles,Sir Edward Walker Lodging,,By St Giles Church,,,,"""with Sir Edward Walker, at his lodgings by St. Giles Church, for my Lord's pedigree"" 30 Jun 1660"
+bear_tavern,The Bear Tavern,,,,,,"""and with him, his friend and my father, and my cozen Scott to the Bear Tavern"" 20 Jun 1660"

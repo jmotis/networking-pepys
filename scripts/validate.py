@@ -89,12 +89,19 @@ def check_nodes(nodes):
             err("nodes.csv:%d  node %r has no name" % (line, nid))
 
         if "_unknown" in nid:
-            if not pepys.UNKNOWN_RE.match(nid):
-                err("nodes.csv:%d  %r must be <type>_unknown_<n> "
-                    "(README principle 4)" % (line, nid))
-            else:
+            if pepys.UNKNOWN_NUM_RE.match(nid):
                 kind, num = nid.rsplit("_unknown_", 1)
                 unknown_nums[kind].append((int(num), line, nid))
+            elif pepys.UNKNOWN_WORD_RE.match(nid):
+                # The GRA's place-qualified form. Allowed, but principle 4 as
+                # written still asks for a number, so keep it visible.
+                warn("nodes.csv:%d  %r qualifies _unknown with a place rather "
+                     "than a number -- allowed, but "
+                     "README principle 4 still says <type>_unknown_<n>"
+                     % (line, nid))
+            else:
+                err("nodes.csv:%d  %r must be <type>_unknown_<n> or "
+                    "<type>_unknown_<place> (README principle 4)" % (line, nid))
 
         by_norm[norm(nid)].append((nid, line))
 
@@ -128,14 +135,94 @@ def check_nodes(nodes):
                  % ", ".join("%s (line %d)" % g for g in group))
 
     # An id that has drifted away from its own name is the usual sign of a typo.
+    # Ids legitimately carry a place qualifier the display name leaves out
+    # ("falcon_inn_cambridge" / "The Falcon Inn" / "Petty Cury, Cambridge"), and
+    # a generic place-type word the name may not repeat, so the comparison runs
+    # against name *and* location and forgives those types.
+    TYPES = {"inn", "tavern", "house", "shop", "church", "park", "college",
+             "alehouse", "chapel", "office", "lodging", "stable", "yard",
+             "chamber", "court", "hall", "pub", "school", "garden"}
     for i, n in enumerate(nodes):
         nid, name = n["id"].strip(), n["name"].strip()
-        if nid and name:
-            a, b = collapse(nid), collapse(name)
-            if a != b and a not in b and b not in a:
-                warn("nodes.csv:%d  id %r and name %r do not correspond"
-                     % (i + 2, nid, name))
+        if not (nid and name):
+            continue
+        # The sequence number of an <type>_unknown_<n> id is checked separately
+        # and never appears in the name, so it is not drift.
+        id_words = {w for w in norm(nid).split()
+                    if w not in TYPES and not w.isdigit()}
+        described = set(norm(name + " " + n["location"]).split())
+        def described_by(word):
+            """Prefix match, so a possessive folded one way in the id and
+            another in the name ("st_james_park" / "St James's Park",
+            "marshes_whitehall" / "Marsh's") is not reported as drift."""
+            stem = word[:4]
+            return any(d == word or d.startswith(stem) or word.startswith(d[:4])
+                       for d in described)
+        missing = {w for w in id_words if not described_by(w)}
+        if missing:
+            warn("nodes.csv:%d  id %r has %s, which is in neither its name %r "
+                 "nor its location %r"
+                 % (i + 2, nid, "/".join(sorted(missing)), name, n["location"]))
+
+    check_variants(nodes)
+    check_evidence(nodes)
     return seen
+
+
+def check_variants(nodes):
+    """The diary's other spellings for a place, so a variant cannot quietly
+    become a second node. This is the duplicate risk CLAUDE.md warns about."""
+    owner = {}
+    for i, n in enumerate(nodes):
+        line, nid = i + 2, n["id"].strip()
+        for v in pepys.variant_list(n.get("variants", "")):
+            if v != v.strip():
+                warn("nodes.csv:%d  variant %r has leading or trailing "
+                     "whitespace" % (line, v))
+            key = norm(v)
+            if not key:
+                warn("nodes.csv:%d  node %r has a blank variant" % (line, nid))
+                continue
+            if key in owner and owner[key][0] != nid:
+                err("variant %r is claimed by both %r (line %d) and %r (line "
+                    "%d) -- one spelling cannot name two places"
+                    % (v, owner[key][0], owner[key][1], nid, line))
+            else:
+                owner[key] = (nid, line)
+            # A variant that merely restates the node's own name carries no
+            # information and makes the next check useless.
+            if key == norm(n["name"]):
+                warn("nodes.csv:%d  variant %r for %r just repeats the name"
+                     % (line, v, nid))
+
+    # A node whose own name or id matches another node's recorded variant is
+    # very likely the duplicate that variant exists to prevent.
+    for i, n in enumerate(nodes):
+        nid = n["id"].strip()
+        for field in ("name", "id"):
+            key = norm(n[field])
+            if key in owner and owner[key][0] != nid:
+                warn("nodes.csv:%d  node %r's %s matches a variant recorded "
+                     "for %r (line %d) -- the same place twice?"
+                     % (i + 2, nid, field, owner[key][0], owner[key][1]))
+
+
+def check_evidence(nodes):
+    """Since the GRA's ruling, notes carries locational and curatorial gloss
+    and evidence carries the diary passage. A quotation left in notes is a
+    migration miss, and it is the warrant that gets lost when notes is
+    rewritten during the coordinate pass."""
+    for i, n in enumerate(nodes):
+        line, nid = i + 2, n["id"].strip()
+        for field in ("notes", "evidence", "variants"):
+            raw = n.get(field, "")
+            if raw != raw.strip():
+                warn("nodes.csv:%d  %s for %r has leading or trailing "
+                     "whitespace, which the .xlsx round-trip will drop"
+                     % (line, field, nid))
+        if '"' in n.get("notes", ""):
+            warn("nodes.csv:%d  notes for %r still quotes the diary -- that "
+                 "belongs in evidence" % (line, nid))
 
 
 # --------------------------------------------------------------- edges
@@ -199,9 +286,23 @@ def check_edges(edges, node_ids):
             err("%s  mode %r is not in the controlled vocabulary (%s)"
                 % (where, mode, ", ".join(sorted(pepys.MODES))))
 
-        raw = e["companions"]
+        raw = e["named_companions"]
+        if raw != raw.strip():
+            warn("%s  named_companions %r has leading or trailing whitespace"
+                 % (where, raw))
+        for field in ("notes", "evidence"):
+            if e[field] != e[field].strip():
+                warn("%s  %s has leading or trailing whitespace, which the "
+                     ".xlsx round-trip would silently normalise away"
+                     % (where, field))
+        # notes is the GRA's column on edges as well as nodes; a warrant left
+        # there is a warrant that gets overwritten.
+        if '"' in e["notes"]:
+            warn("%s  notes quotes the diary -- that belongs in evidence, and "
+                 "notes is the GRA's column" % where)
         if "," in raw and ";" not in raw:
-            warn("%s  companions %r uses a comma -- separator is '; '" % (where, raw))
+            warn("%s  named_companions %r uses a comma -- separator is '; '"
+                 % (where, raw))
         for person in pepys.companion_list(raw):
             if person != person.strip(" .;"):
                 warn("%s  companion %r has stray punctuation" % (where, person))
@@ -243,12 +344,55 @@ def check_continuity(edges):
 def check_people(edges):
     by_norm = collections.defaultdict(set)
     for e in edges:
-        for person in pepys.companion_list(e["companions"]):
+        for person in pepys.companion_list(e["named_companions"]):
             by_norm[norm(person)].add(person)
     for key, spellings in sorted(by_norm.items()):
         if len(spellings) > 1:
             warn("companion spelled %d ways: %s"
                  % (len(spellings), " | ".join(sorted(spellings))))
+
+    # Folding by case and plural misses a genuine misspelling of the same
+    # person ("Edward Sheply" beside "Edward Shipley"), which is the likelier
+    # error once a few hundred names have accumulated. Compare the distinct
+    # names pairwise and report close ones.
+    names = sorted({p for s in by_norm.values() for p in s})
+    for i, a in enumerate(names):
+        for b in names[i + 1:]:
+            if norm(a) == norm(b):
+                continue                      # already reported above
+            TITLES = ("mr", "mrs", "miss", "dr", "sir", "lady", "captain",
+                      "lieutenant", "colonel", "major")
+            def title(x):
+                head = x.lower().split()[0].rstrip(".")
+                return head if head in TITLES else ""
+            # "Mr Sheply" and "Mrs Sheply" are two people, not one spelling, so
+            # a differing honorific is not a near miss.
+            if title(a) != title(b):
+                continue
+            if difflib.SequenceMatcher(None, a.lower(), b.lower()).ratio() >= 0.88:
+                warn("companions %r and %r are nearly the same -- one person "
+                     "or two?" % (a, b))
+
+
+def check_crosswalk(node_ids):
+    """The first-gen crosswalk stores curated ids, so a node rename can leave it
+    pointing at places that no longer exist -- which makes diff_firstgen.py
+    report the rename as a disagreement. Advisory: it is a diagnostic aid, not
+    part of the dataset."""
+    path = os.path.join(pepys.CURATED, "crosswalk.csv")
+    if not os.path.exists(path):
+        return
+    import csv
+    with open(path, newline="", encoding="utf-8") as fh:
+        rows = list(csv.DictReader(fh))
+    stale = collections.defaultdict(list)
+    for r in rows:
+        cid = (r.get("curated_id") or "").strip()
+        if cid and cid not in node_ids:
+            stale[cid].append(r.get("firstgen_id", "?"))
+    for cid, refs in sorted(stale.items()):
+        warn("crosswalk.csv points at %r, which is not in nodes.csv "
+             "(from %s) -- renamed or retired?" % (cid, ", ".join(sorted(refs))))
 
 
 def check_coverage(edges, nodes, node_ids):
@@ -291,6 +435,7 @@ def main():
     check_edges(edges, node_ids)
     check_continuity(edges)
     check_people(edges)
+    check_crosswalk(node_ids)
     if not args.year:
         check_coverage(edges, nodes, node_ids)
 

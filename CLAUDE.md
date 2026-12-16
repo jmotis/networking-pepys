@@ -6,13 +6,27 @@ Claude drafts, the project GRA reviews, rulings are written down.
 
 ## Before drafting anything
 
-1. Read `DECISIONS.md` — the rulings already made. Apply them; do not
-   re-litigate them. If a case isn't covered, draft the most defensible reading
-   and **flag it** for the team rather than deciding silently.
-2. Read `README.md` principles 1–12 for identifier naming.
+1. Read `HUMANDECISIONS.md` — the GRA's rulings. Apply them; do not
+   re-litigate them. Section A is what is still waiting on a ruling; B to D are
+   binding. If a case isn't covered, draft the most defensible reading and
+   **flag it into section A** rather than deciding silently. Never write a
+   ruling into that file yourself.
+   Then read `CLAUDEDECISIONS.md` — your own drafting method, the defaults for
+   when the diary is silent, and the corrections already made. Record new
+   drafting judgement there, not in `HUMANDECISIONS.md`.
+   `DECISIONS.md` is the closed record to 11 November 2026. Consult it for the
+   history behind a rule; never add to it.
+2. Read `README.md` for identifier naming. **Nothing is missing**: it is one
+   Markdown ordered list of 13 principles, which renders 1–13. The literal
+   numbers in the source read 1–5, 7–11, 13, 14, 16, because Markdown
+   renumbers a list on render and ignores what is typed. This project cites
+   the **source** numbers (so "principle 14" is ships), and those differ from
+   what a reader of the rendered file sees from the sixth item on. Quote the
+   principle's words alongside its number, and read the whole list.
 3. Check `network-data/curated/nodes.csv` for an existing node before inventing
    one. Variant spellings and honorific differences are the main source of
-   accidental duplicates.
+   accidental duplicates, so search the `variants` column as well as `name` and
+   `id` — that column exists to catch exactly this.
 
 ## Canonical data
 
@@ -49,8 +63,24 @@ Stdlib only, except the two `.xlsx` scripts, which need `openpyxl`.
 - **Continuity.** Every departure leaves the previous arrival, across day
   boundaries too. If a day cannot be closed, the night was spent elsewhere —
   model it, don't paper over it.
-- **Edge ids never get renumbered.** Insert at the right row with the next free
-  id.
-- **Companions** travel *with* Pepys; people met at the destination do not count.
+- **Edge ids are contiguous**, in row order from `100001`. Inserting or removing
+  a leg mid-month means renumbering everything after it, so never cite an id
+  where the reference has to last — cite a date and a leg.
+- **Ships.** A named ship is one location however far she sails; the node is
+  `the_` plus the vessel's name — `the_naseby`, `the_london`. The prefix keeps
+  the ship *London* apart from `city_of_london`. Water travel is always
+  `mode` = `boat`; there is no `ship` mode. No cabin or deck nodes.
+- **Companions.** The edge column is `named_companions` (renamed from
+  `companions`, 12 Nov 2026; nothing else about it changed). Only people who
+  travelled *with* Pepys — someone met at the destination does not count.
 - **Never invent coordinates.** That field is the GRA's.
+- **`notes` vs `evidence` vs `variants`.** Both `nodes.csv` and
+  `edges_<year>.csv` carry `notes` and `evidence`. **`notes` is the GRA's
+  column in both — never write in it.** `evidence` is yours: the diary passage
+  warranting the identification or the leg, quoted, with the date. `variants` holds the diary's *other spellings for the same
+  place* ("the 3 Tun tavern" for `three_tuns_tavern`, "Mr Laxton's" for
+  `john_layton_apothecary`), `; `-separated — not narrative fragments and not a
+  restatement of the name. The validator cross-checks every node's name and id
+  against it, so a variant recorded here stops that spelling becoming a second
+  node.
 - Full detail in `WORKFLOW.md`.

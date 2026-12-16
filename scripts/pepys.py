@@ -11,15 +11,28 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CURATED = os.path.join(REPO, "network-data", "curated")
 NODES = os.path.join(CURATED, "nodes.csv")
 
-NODE_COLS = ["id", "name", "location", "latitude", "longitude", "notes"]
+NODE_COLS = ["id", "name", "variants", "location", "latitude", "longitude",
+             "notes", "evidence"]
+# notes  -- locational and curatorial gloss; supports the GRA's coordinate work
+# evidence -- the diary passage that warrants the identification
+# variants -- the diary's other spellings for this same place, "; "-separated
 EDGE_COLS = ["id", "source", "target", "year", "month", "day", "mode",
-             "companions", "notes"]
+             "named_companions", "notes", "evidence"]
+# Edges carry the same split as nodes: evidence is Claude's warrant for the
+# leg, quoted from the diary; notes is the GRA's column and Claude does not
+# write in it. named_companions was "companions" until 12 Nov 2026.
 
 # Controlled vocabulary for edge.mode. Extend deliberately, not ad hoc.
 MODES = {"walk", "coach", "boat", "horse", "wagon", "sedan", "cart", "ship"}
 
-# README principle 4: unknown locations are <type>_unknown_<n>.
-UNKNOWN_RE = re.compile(r"^[a-z][a-z_]*_unknown_\d+$")
+# README principle 4: unknown locations are <type>_unknown_<n>. The GRA's May
+# 1660 review also introduced a place-qualified form (cliff_unknown_deal,
+# dutch_ship_unknown), so both are accepted; validate.py warns on the second
+# because principle 4 as written still asks for a number. See HUMANDECISIONS
+# section A2.
+UNKNOWN_NUM_RE = re.compile(r"^[a-z][a-z_]*_unknown_\d+$")
+UNKNOWN_WORD_RE = re.compile(r"^[a-z][a-z_]*_unknown(_[a-z]+)?$")
+UNKNOWN_RE = UNKNOWN_NUM_RE  # kept for callers wanting the strict form
 ID_RE = re.compile(r"^[a-z0-9]+(_[a-z0-9]+)*$")
 
 # Old Style: the year began 25 March, so 1 Jan - 24 Mar carries a split year.
@@ -81,16 +94,21 @@ def all_edges():
 
 
 def companion_list(raw):
-    """Edge companions are a single '; '-separated field."""
+    """Edge named_companions is a single '; '-separated field."""
     return [p.strip() for p in (raw or "").split(";") if p.strip()]
 
 
 def next_edge_id(existing):
-    """Edge ids are stable surrogate keys in the 1xxxxx block.
+    """The next free edge id in the 1xxxxx block.
 
-    Chronology comes from (year, month, day) plus row order within a day, NOT
-    from the id -- so an edge inserted into an already-reviewed month gets the
-    next free id and is placed in the correct row position. See DECISIONS.md.
+    Ids are CONTIGUOUS in row order from 100001, so inserting or removing a leg
+    mid-month means renumbering everything after it. Never cite an id where the
+    reference has to last -- cite a date and a leg. See HUMANDECISIONS.md.
     """
     nums = [int(e["id"]) for e in existing if str(e.get("id", "")).isdigit()]
     return max(nums) + 1 if nums else 100001
+
+
+def variant_list(raw):
+    """Node variants are a single '; '-separated field, like companions."""
+    return [p.strip() for p in (raw or "").split(";") if p.strip()]
